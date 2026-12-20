@@ -15,7 +15,7 @@ Working on mobile systems, hardware bring-up, and reproducible debugging.
 ### 社区项目
 
 - [iDroid](https://github.com/bywanfeng/iDroid) — 来自 [tiann/iDroid](https://github.com/tiann/iDroid) 的 Fork。
-- [VIVO-OTA-Tracker](https://github.com/bywanfeng/VIVO-OTA-Tracker) — VIVO ROM 跟踪工具。
+- [VIVO-OTA-Tracker](https://github.com/bywanfeng/VIVO-OTA-Tracker) — 来自 [JerryTse-OSS/VIVO-OTA-Tracker](https://github.com/JerryTse-OSS/VIVO-OTA-Tracker) 的 Fork，跟踪 VIVO ROM。
 - [内核构建仓库](https://github.com/bywanfeng?tab=repositories) — Android 设备相关构建与社区适配，具体来源以各仓库说明为准。
 
 ### 开发记录
